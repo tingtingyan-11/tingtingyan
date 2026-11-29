@@ -184,7 +184,7 @@
 
     'hero.eyebrow': '罗尔斯商学院 · 德克萨斯理工大学',
     'hero.titles': '供应链管理 Jerry S. Rawls 讲席教授<br />科研与对外合作副院长<br /><span class="muted">市场营销与供应链管理系</span><br /><span class="muted">德克萨斯理工大学</span>',
-    'hero.award': '<strong>2026 年科睿唯安（Clarivate）“高被引科学家”</strong><br />全球约每 1,000 名研究者中仅 1 人获此殊荣。自 2014 年以来，以德克萨斯理工大学（含健康科学中心）为署名单位入选该名单的研究者共八位，本人为其中之一。',
+    'hero.award': '<strong>2026 年科睿唯安（Clarivate）“高被引科学家”</strong><br />全球约每 1,000 名研究者中仅 1 人获此殊荣。自 2014 年以来，以德克萨斯理工大学（含健康科学中心）为署名单位入选该名单的研究者共八位，本人为其中之一。在<a href="https://omlist.edutool.org/faculty" target="_blank" rel="noopener" style="text-decoration:underline;">运营与供应链管理（OM/SCM）教师名录</a>收录的 2,149 位在职教师中，有四位运营与供应链管理学者入选 2026 年名单，本人为其中之一。',
     'hero.bio': '我研究企业如何通过运用其供应网络、并理解供应商的延伸网络来实现可持续创新。我的研究涵盖供应商创新、供应网络结构、行为运营管理，以及跨组织新产品开发项目的管理——综合运用实地实验、问卷调查、二手面板数据与仿真方法。',
     'link.email': '邮箱', 'link.ttu': 'TTU 主页',
     'edu.label': '教育背景',
